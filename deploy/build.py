@@ -439,7 +439,7 @@ PAGES.remove('/404/')
 rules = ['# --- згенеровано deploy/build.py ---', 'Options -MultiViews -Indexes', 'AddDefaultCharset UTF-8', 'ErrorDocument 404 /404/index.html', 'ErrorDocument 410 /404/index.html',
          '# Адреси без слеша в кінці, як на Wix (/post/..., /blog, /volunteer): не додаємо слеш і не робимо зайвий редирект', 'DirectorySlash Off', 'RewriteEngine On',
          'RewriteCond %{HTTP_HOST} ^www\\.(.+)$ [NC]', 'RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]',
-         'RewriteCond %{HTTPS} off', 'RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]',
+         '# https: CityHost працює через nginx-проксі, тому дивимось і на X-Forwarded-Proto; тестовий домен *.chost.com.ua не чіпаємо', 'RewriteCond %{HTTP_HOST} !\\.chost\\.com\\.ua$ [NC]', 'RewriteCond %{HTTPS} !=on', 'RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]', 'RewriteCond %{HTTP:X-Forwarded-Ssl} !on [NC]', 'RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]',
          '# Wix-адреси, що лишились такими самими: /post/x/ та /blog/ → без слеша',
          'RewriteRule ^(post/[^/]+|blog|blog/categories/[^/]+|volunteer|career-consulting)/$ /$1 [R=301,L]']
 for old, new in REDIRECTS.items():
