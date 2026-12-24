@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://setup.org.ua/sitemap.xml

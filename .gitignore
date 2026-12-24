@@ -1,0 +1,11 @@
+.DS_Store
+*.zip
+
+*.png
+!assets/**/*.png
+lms/config.php
+lms/data/*.sqlite*
+lms/data/*
+!lms/data/.htaccess
+assets/uploads/*
+!assets/uploads/.htaccess

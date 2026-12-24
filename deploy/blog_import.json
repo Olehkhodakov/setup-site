@@ -1,0 +1,555 @@
+[
+ {
+  "title": "Чому одних чують, а інших — ні",
+  "date": "2026-11-20",
+  "slug": "чому-одних-чують-а-інших-ні",
+  "cover": null,
+  "cat": null
+ },
+ {
+  "title": "Як визначити проблему проєкту: чому ідея сама по собі нічого не варта",
+  "date": "2026-10-16",
+  "slug": "як-визначити-проблему-проєкту-чому-ідея-сама-по-собі-нічого-не-варта",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_b0c2177bc9174cac84df27f7ead15171~mv2.jpg",
+  "cat": null
+ },
+ {
+  "title": "Організація онлайн форуму: практичні поради",
+  "date": "2026-07-27",
+  "slug": "організація-онлайн-форуму-практичні-поради",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_6b39e18a04284285bad70132bf5b4546~mv2.png",
+  "cat": null
+ },
+ {
+  "title": "Переваги участі у форумі Діалог+ як форум для критичного мислення",
+  "date": "2026-06-30",
+  "slug": "переваги-участі-у-форумі-діалог-як-форум-для-критичного-мислення",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_d03d88b8f52749ffa7a59af2c465ed16~mv2.jpg",
+  "cat": null
+ },
+ {
+  "title": "Аргументація у менеджменті та комунікаціях",
+  "date": "2025-12-26",
+  "slug": "аргументація-у-менеджменті-та-комунікаціях",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_adf92cf1e81541bb8bcc95e7395f390e~mv2.png",
+  "cat": null
+ },
+ {
+  "title": "Тренінги з дебатів та ефективної комунікації для команд Червоного Хреста України",
+  "date": "2025-12-24",
+  "slug": "тренінги-з-дебатів-та-ефективної-комунікації-для-команд-червоного-хреста-україни",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_a2f2ffb35cc948f68c6fb3d5602c5d06~mv2.jpg",
+  "cat": null
+ },
+ {
+  "title": "Чому менеджеру потрібні не лише знання, а й тренування",
+  "date": "2025-09-22",
+  "slug": "чому-менеджеру-потрібні-не-лише-знання-а-й-тренування",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_3281c78ab8fa4bc3af575cdc356c2175~mv2.jpg",
+  "cat": null
+ },
+ {
+  "title": "Як хаос у комунікації знищує ефективність компанії та що з цим робити?",
+  "date": "2025-03-20",
+  "slug": "як-хаос-у-комунікації-знищує-ефективність-компанії-та-що-з-цим-робити",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_aab3ed5c1c2a45199aeedd5de49e9c10~mv2.jpg",
+  "cat": null
+ },
+ {
+  "title": "🔝 ТОП-10 НАВИЧОК ДЛЯ ПЕРСОНАЛУ, ЯКІ РОБЛЯТЬ КОМАНДУ НЕПЕРЕМОЖНОЮ 🚀",
+  "date": "2025-03-17",
+  "slug": "топ-10-навичок-для-персоналу-які-роблять-команду-непереможною",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_e9590764ac664c2581c4b3fd02ded302~mv2.jpg",
+  "cat": null
+ },
+ {
+  "title": "Конкурс на закупівлю послуг спеціаліста(ки) з моніторингу і оцінки",
+  "date": "2024-02-08",
+  "slug": "конкурс-послуг-моніторингу-і-оцінки",
+  "cover": "https://static.wixstatic.com/media/7b52d6_e99677a6171c40eca7a2d6b1dd1ad507~mv2.jpg",
+  "cat": "Конкурси"
+ },
+ {
+  "title": "Конкурс на закупівлю послуг SMM спеціаліста(ки)",
+  "date": "2024-01-28",
+  "slug": "конкурс-на-закупівлю-послуг-smm",
+  "cover": "https://static.wixstatic.com/media/7b52d6_e99677a6171c40eca7a2d6b1dd1ad507~mv2.jpg",
+  "cat": "Конкурси"
+ },
+ {
+  "title": "Let's Discuss",
+  "date": "2023-12-10",
+  "slug": "let-s-discuss-1",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_a4c0119645ca4a55ae102590615940daf003.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Let's Discuss Міжнародні діалоги",
+  "date": "2023-12-09",
+  "slug": "let-s-discuss-міжнародні-діалоги",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_fd10669a32714cd5abaa8ef421e63ff9~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Завершення курсу \"Human Rights+\"",
+  "date": "2023-12-04",
+  "slug": "завершення-курсу-human-rights",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_df21bd1340ac468cbebb8e927e1210d2~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Старт курсу \"Human Rights+\"",
+  "date": "2023-11-20",
+  "slug": "старт-курсу-human-rights",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_64e3f038e01e4958856318e8a18d0533~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Конкурс на закупівлю послуг постачання реклами",
+  "date": "2023-11-14",
+  "slug": "конкурс-на-закупівлю-послуг-постачання-реклами",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_d5bc2ba8434c420fb77f795bb8746f5b~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Всеукраїнський турнір \"Кубок Фенікса\"",
+  "date": "2023-10-28",
+  "slug": "всеукраїнський-турнір-кубок-фенікса",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_0af7e2d65f4a4aed9be51ac771de1855~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Let's Discuss",
+  "date": "2023-10-19",
+  "slug": "let-s-discuss",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_951296a010af4127b1e9a806b4ca5b0e~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Дебатна Ліга 2023 завершена!",
+  "date": "2023-10-05",
+  "slug": "вінницька-дебатна-ліга-2023",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_34e1c68b01ca447791fec1ed4af000f0~mv2.png",
+  "cat": "Новини"
+ },
+ {
+  "title": "Вінницька Дебатна Ліга (статті)",
+  "date": "2023-10-05",
+  "slug": "вінницька-дебатна-ліга-статті",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_07ac1316cf3c47a380d2bdfab5942d23~mv2.png",
+  "cat": "Статті"
+ },
+ {
+  "title": "УВАГА! КОНКУРС!",
+  "date": "2023-10-04",
+  "slug": "увага-конкурс",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_070d6eabc762441588fe412215b983a2~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "📢 НАБІР У КОМАНДУ СЕТАПа 🌟",
+  "date": "2023-09-23",
+  "slug": "набір-у-команду-сетапа",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_887da230ea03469c9e164754b24e5d51~mv2.jpg",
+  "cat": "Новини"
+ },
+ {
+  "title": "Дебатна Ліга",
+  "date": "2023-09-22",
+  "slug": "дебатна-ліга",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_ee98c5618e6748248b532492bc8e466b~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Зустріч з представницями German Marshall Fund",
+  "date": "2023-09-19",
+  "slug": "зустріч-з-представницями-german-marshall-fund",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_4e69132c28d04eff99b2d5f24da56bd8~mv2.jpg",
+  "cat": "Новини"
+ },
+ {
+  "title": "\"Волинська толока\"",
+  "date": "2023-09-12",
+  "slug": "волинська-толока",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_10c2c96bad73405ab42fdc6716c212cc~mv2.png",
+  "cat": "Новини"
+ },
+ {
+  "title": "Курс Debate+",
+  "date": "2023-09-04",
+  "slug": "курс-debate",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_a704a4fe4589459a844d6b177e553487~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Дводенний тренінг з фандрайзингу",
+  "date": "2023-08-10",
+  "slug": "дводенний-тренінг-з-фандрайзингу",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_c8375b05f1464275b1cb7c4df927bad0~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Тренінги з оцінки організації та стратегії",
+  "date": "2023-08-08",
+  "slug": "тренінги-з-оцінки-організації-та-стратегії",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_39eac2d81948461b8df3f9462971e381~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Тренінги з менеджменту організацій",
+  "date": "2023-06-29",
+  "slug": "тренінги-з-менеджменту-організацій",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_fdff7e2d2ae24968a192b52adabc8036~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Leadership+",
+  "date": "2023-06-06",
+  "slug": "leadership-3",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_fc04b38a7c924e57b0b3522b6d7fb3fa~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Leadership+",
+  "date": "2023-06-01",
+  "slug": "leadership-4",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_f326bdb96874402fa8818113023e40c2~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Leadership+",
+  "date": "2023-05-19",
+  "slug": "leadership-2",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_7fc38c1121bd431e8c94d73c9cc225af~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Leadership+",
+  "date": "2023-05-13",
+  "slug": "leadership-1",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_d40c3462d7b34b0aa6aca43f5a0273ac~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Leadership+",
+  "date": "2023-04-24",
+  "slug": "leadership",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_e91ec6983a6640d08dda7e6315fa5822~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Жива зустріч",
+  "date": "2023-04-02",
+  "slug": "жива-зустріч",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_1526c36867634e0cb5a5681d26a3cbfa~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Майстер-клас з вишивки",
+  "date": "2023-04-02",
+  "slug": "майстер-клас-з-вишивки",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_2cfa6362d8894dee9c726ce8c2d1f25c~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Тендер з організації трьох дводенних інтенсивів у місті Вінниця",
+  "date": "2023-03-22",
+  "slug": "тендер-з-організації-трьох-дводенних-інтенсивів-у-місті-вінниця",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_d6697938e08b4aba9f5a8899cd5761cf~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Тендер на виготовлення 10 відеороликів",
+  "date": "2023-03-19",
+  "slug": "тендер-на-виготовлення-10-відеороликів",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_aa7043c1e9ec4db9bcafa3feafd2f8ab~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Штучний Інтелект – ризик чи перспектива? ⚠️",
+  "date": "2023-03-13",
+  "slug": "штучний-інтелект-ризик-чи-перспектива",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_a18553cca1d24dcba6e19eadecf430f3~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Майстер-клас - Йога терапія",
+  "date": "2023-02-18",
+  "slug": "майстер-клас-йога-терапія-1",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_9d8a910bc32a4e429ae1545d4e8e908e~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Майстер-клас - ЙОГА ТЕРАПІЯ",
+  "date": "2023-02-14",
+  "slug": "майстер-клас-йога-терапія",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_625504b22eff48fda75bff4241378ddc~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "ТОП-5 визначних ораторів світу",
+  "date": "2023-01-21",
+  "slug": "топ-5-визначних-ораторів-світу",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_59fa5a0f5a2c408c8395da1019ee7b84~mv2.jpg",
+  "cat": "Статті"
+ },
+ {
+  "title": "Важлива новина у світі розробок штучного інтелекту.",
+  "date": "2023-01-10",
+  "slug": "важлива-новина-у-світі-розробок-штучного-інтелекту",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_a10ed144049a4a66979fc88415bc878e~mv2.jpg",
+  "cat": "Статті"
+ },
+ {
+  "title": "Набір на курс \"Debate+\"",
+  "date": "2023-01-04",
+  "slug": "набір-на-курс-debate",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_6a1f3c44660245ed82553a0266d7e838~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Етика громадянина",
+  "date": "2023-01-03",
+  "slug": "етика-громадянина",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_6e098c98fe094253b8277023e1cdd017~mv2.jpg",
+  "cat": "Статті"
+ },
+ {
+  "title": "Майстер-клас з ліпки глиною \"Підготовка до Різдва\" 23/12/22",
+  "date": "2022-12-14",
+  "slug": "майстер-клас-з-ліпки-глиною-підготовка-до-різдва-23-12-22",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_3677377be7254c9797caef57f179ff9a~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Увага! Майстер-клас перенесено через повітряну тривогу",
+  "date": "2022-12-12",
+  "slug": "увага-майстер-клас-перенесено-через-повітряну-тривогу",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_09f651c2560a4f198006ed49e073f7d7~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Майстер-клас з малювання",
+  "date": "2022-11-29",
+  "slug": "майстер-клас-з-малювання",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_dcf0d92bad6f46f89bbf497b7fba4f43~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Майстер-клас з ліпки глиною \"Підготовка до Різдва\"",
+  "date": "2022-11-28",
+  "slug": "майстер-клас-з-ліпки-глиною-підготовка-до-різдва",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_a9eeebdc25ec402e8fa9308601afa269~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Майстер-клас з малювання \"Діалог - джерело натхнення\"",
+  "date": "2022-11-17",
+  "slug": "майстер-клас-з-малювання-діалог-джерело-натхнення",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_fd0a9c5643f84dc79494ebcb363aa394~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Дебатний майстер-клас \"Debate+\"",
+  "date": "2022-11-17",
+  "slug": "дебатний-майстер-клас-debate",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_a318a1066b674c44a742bf513141bda7~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Екскурсія «Шляхетна Вінниччина. Матриця. Перезавантаження\"",
+  "date": "2022-11-16",
+  "slug": "екскурсія-шляхетна-вінниччина-матриця-перезавантаження-1",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_ad3710eafea94032a15b0af3d2ed13de~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Серія тематичних зустрічей",
+  "date": "2022-11-16",
+  "slug": "серія-тематичних-зустрічей",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_66d18d66ff0d4d6e9e55c28e45d1c43e~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Цикл екскурсій в рамках проєкту \"Dialogue+\"",
+  "date": "2022-11-07",
+  "slug": "цикл-екскурсій-в-рамках-проєкту-dialogue",
+  "cover": null,
+  "cat": "Анонси"
+ },
+ {
+  "title": "ПЛАН \"Б\"",
+  "date": "2022-11-04",
+  "slug": "план-б",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_7af8f72fe7464370b23504ef01c15b61~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Екскурсія «Шляхетна Вінниччина. Матриця. Перезавантаження»",
+  "date": "2022-10-30",
+  "slug": "екскурсія-шляхетна-вінниччина-матриця-перезавантаження",
+  "cover": null,
+  "cat": null
+ },
+ {
+  "title": "“Шляхетна Вінниця. Матриця. Початок.”",
+  "date": "2022-10-30",
+  "slug": "шляхетна-вінниця-матриця-початок-1",
+  "cover": null,
+  "cat": "Анонси"
+ },
+ {
+  "title": "Екскурсія \"Чарівний світ кіно\"",
+  "date": "2022-10-30",
+  "slug": "екскурсія-чарівний-світ-кіно",
+  "cover": null,
+  "cat": "Анонси"
+ },
+ {
+  "title": "Круглий стіл “ПЛАН Б”",
+  "date": "2022-10-30",
+  "slug": "круглий-стіл-план-б",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_7af8f72fe7464370b23504ef01c15b61~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Вінниця за 100 хвилин",
+  "date": "2022-10-23",
+  "slug": "вінниця-за-100-хвилин",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_978d5fc063cf4e9e89d8014664ad9777~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Шляхетна Вінниця. Матриця. Початок.",
+  "date": "2022-10-23",
+  "slug": "шляхетна-вінниця-матриця-початок",
+  "cover": null,
+  "cat": "Анонси"
+ },
+ {
+  "title": "Найкраща оглядова екскурсія Вінниці на автобусі-кабріолеті Bus Pass",
+  "date": "2022-10-16",
+  "slug": "найкраща-оглядова-екскурсія-вінниці-на-автобусі-кабріолеті-bus-pass",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_09ca7640d5a34169922ad3b7d8356244~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Цикл екскурсій",
+  "date": "2022-10-12",
+  "slug": "цикл-екскурсій",
+  "cover": null,
+  "cat": "Анонси"
+ },
+ {
+  "title": "Форум \"ДІАЛОГ+\"",
+  "date": "2022-10-12",
+  "slug": "форум-діалог-1",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_4e164e2f3a0e4d66a9f2f80f02374503~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Форум \"ДІАЛОГ+\"",
+  "date": "2022-10-05",
+  "slug": "форум-діалог",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_073acdfa1113477dada66c2c89d298ba~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Тендер з забезпечення матеріалами майстер-класів",
+  "date": "2022-08-15",
+  "slug": "тендер-з-забезпечення-матеріалами-майстер-класів",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_a09e713be1f9453c8afc945f3978bf7e~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Тендер з організації перерви на каву для учасників зустрічей",
+  "date": "2022-08-15",
+  "slug": "тендер-з-організації-перерви-на-каву-для-учасників-зустрічей",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_5291ee36599448579474be100cd6165a~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "УВАГА!!! ТЕНДЕР ПОДОВЖЕНО ДО 17.09.2022",
+  "date": "2022-08-15",
+  "slug": "увага-тендер-подовжено-до-17-09-2022",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_74fcfa61925a4ce284ddf3ce4f301a24~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Цикл заходів в рамках проєкту HumanRights+",
+  "date": "2022-08-14",
+  "slug": "цикл-заходів-в-рамках-проєкту-humanrights",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_87b05eb9b5a245038e80c73fbf6f147f~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Екскурсія «Вуличний Лувр»",
+  "date": "2022-08-10",
+  "slug": "екскурсія-вуличний-лувр",
+  "cover": null,
+  "cat": "Анонси"
+ },
+ {
+  "title": "Тендер на вибір постачальників послуг з організації форуму громадських організацій",
+  "date": "2022-08-09",
+  "slug": "тендер-на-вибір-постачальників-послуг-з-організації-форуму-громадських-організацій",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_3a3018b990e74d4f8f7a0b0f613f2107~mv2.png",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Екскурсія для ВПО",
+  "date": "2022-08-07",
+  "slug": "екскурсія-для-впо",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_96f2b91b4c744db7ab70705cf9b46613~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Проєкт Dialogue+",
+  "date": "2022-07-24",
+  "slug": "проєкт-dialogue",
+  "cover": null,
+  "cat": "Анонси"
+ },
+ {
+  "title": "Welcome to IT",
+  "date": "2022-07-17",
+  "slug": "welcome-to-it",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_abfe78963ab046818c3ce200618056ea~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Кар’єрний розвиток",
+  "date": "2022-07-12",
+  "slug": "кар-єрний-розвиток",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_772ca226a6914229accc9c584536a3c1~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Екскурсія для тих, хто в наслідок війни опинився у Вінниці",
+  "date": "2022-06-26",
+  "slug": "екскурсія-для-тих-хто-в-наслідок-війни-опинився-у-вінниці",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_528946dbcf8048b086efc0f2e27addca~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Консультування для ВПО",
+  "date": "2022-06-20",
+  "slug": "консультування-для-впо",
+  "cover": null,
+  "cat": "Анонси"
+ },
+ {
+  "title": "Публічна дискусія",
+  "date": "2022-06-06",
+  "slug": "публічна-дискусія",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_6e15192d78d741db9c1aad2eb968a3c9~mv2.jpg",
+  "cat": "Анонси"
+ },
+ {
+  "title": "Публічна дискусія \"Виклики та можливості інтеграції ВПО у приймаючі громади\"",
+  "date": "2022-05-31",
+  "slug": "публічна-дискусія-виклики-та-можливості-інтеграції-впо-у-приймаючі-громади",
+  "cover": "https://static.wixstatic.com/media/d1c1d1_984dc57797714ab78a2e1075e6d9fb0a~mv2.jpg",
+  "cat": "Анонси"
+ }
+]
