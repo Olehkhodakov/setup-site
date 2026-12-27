@@ -35,6 +35,44 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['act'] ?? '') === 'add') {
     }
     redirect('contacts.php');
 }
+// імпорт CSV з Wix (Contacts → Export). Нові email додаються, наявні не змінюються.
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['act'] ?? '') === 'import') {
+    check_csrf();
+    $tmp = $_FILES['csv']['tmp_name'] ?? '';
+    if (!$tmp || !is_uploaded_file($tmp)) { flash('Виберіть CSV-файл.', 'err'); redirect('contacts.php'); }
+    $raw = (string)file_get_contents($tmp);
+    if (str_starts_with($raw, "\xEF\xBB\xBF")) $raw = substr($raw, 3);
+    $line1 = strtok($raw, "\n");
+    $del = substr_count((string)$line1, ';') > substr_count((string)$line1, ',') ? ';' : ',';
+    $fh = fopen('php://temp', 'w+'); fwrite($fh, $raw); rewind($fh);
+    $head = array_map(fn($h) => mb_strtolower(trim((string)$h)), fgetcsv($fh, 0, $del, '"', '\\') ?: []);
+    $col = function (array $want, array $not = []) use ($head) {
+        foreach ($head as $i => $h) { foreach ($want as $w) if (str_contains($h, $w)) { foreach ($not as $n) if (str_contains($h, $n)) continue 3; return $i; } }
+        return null;
+    };
+    $cE = $col(['email'], ['status', 'subscri', 'bounce', 'label']); $cF = $col(['first name', "ім'я"]); $cL = $col(['last name', 'прізвище']);
+    $cN = $col(['name'], ['first', 'last', 'company']); $cP = $col(['phone', 'телефон']); $cC = $col(['city', 'місто']);
+    $cS = $col(['subscriber status', 'email subscriber', 'subscription']); $cCr = $col(['created']); $cA = $col(['last activity', 'last seen']);
+    if ($cE === null) { flash('У файлі не знайдено колонки з email.', 'err'); redirect('contacts.php'); }
+    $st = db()->prepare("INSERT OR IGNORE INTO users(name, email, phone, pass, source, subscribed, tags, city, created, last_seen) VALUES(?, ?, ?, '', 'wix', ?, 'wix-контакт', ?, ?, ?)");
+    $g = fn($r, $c) => $c === null ? '' : trim((string)($r[$c] ?? ''));
+    $dt = function (string $v, string $fmt) { $t = $v !== '' ? strtotime($v) : false; return $t ? date($fmt, $t) : null; };
+    $added = 0; $seen = 0;
+    db()->beginTransaction();
+    while (($r = fgetcsv($fh, 0, $del, '"', '\\')) !== false) {
+        $email = mb_strtolower($g($r, $cE));
+        if (!filter_var($email, FILTER_VALIDATE_EMAIL)) continue;
+        $seen++;
+        $name = trim($g($r, $cF) . ' ' . $g($r, $cL)) ?: ($g($r, $cN) ?: explode('@', $email)[0]);
+        $sv = mb_strtolower($g($r, $cS));
+        $sub = ($sv !== '' && str_contains($sv, 'subscribed') && !str_contains($sv, 'unsub') && !str_contains($sv, 'never')) ? 1 : 0;
+        $st->execute([mb_substr($name, 0, 120), $email, mb_substr($g($r, $cP), 0, 40), $sub, mb_substr($g($r, $cC), 0, 80), $dt($g($r, $cCr), 'Y-m-d') ?? date('Y-m-d'), $dt($g($r, $cA), 'Y-m-d H:i:s')]);
+        $added += $st->rowCount();
+    }
+    db()->commit();
+    flash("Імпорт: у файлі $seen контактів з email, додано нових $added, решта вже були в базі.");
+    redirect('contacts.php?src=wix');
+}
 $total = (int)q("SELECT COUNT(*) FROM users u $W", $args)->fetchColumn();
 $per = 50; $page = max(1, (int)($_GET['p'] ?? 1));
 $rows = q("$sql ORDER BY COALESCE(u.last_seen, u.created) DESC LIMIT $per OFFSET " . (($page - 1) * $per), $args)->fetchAll();
@@ -42,7 +80,7 @@ $keep = array_filter(['q' => $qs, 'f' => $f, 'src' => $src, 'course' => $course]
 admin_head('Контакти', 'contacts.php');
 ?>
 <div class="ph"><div><h1>Контакти <span class="muted">· <?= $total ?></span></h1><p class="muted">Учасники курсів, люди з форм сайту і всі контакти зі старого сайту на Wix. Якщо в людини немає акаунта, вона активує його через «Реєстрацію» або «Забули пароль» з тим самим email.</p></div>
-<div class="row"><a class="btn o" href="?<?= e(http_build_query($keep + ['export' => 'csv'])) ?>">Експорт CSV</a><button class="btn" onclick="document.getElementById('add').showModal()">+ Контакт</button></div></div>
+<div class="row"><a class="btn o" href="?<?= e(http_build_query($keep + ['export' => 'csv'])) ?>">Експорт CSV</a><button class="btn o" onclick="document.getElementById('imp').showModal()">Імпорт CSV з Wix</button><button class="btn" onclick="document.getElementById('add').showModal()">+ Контакт</button></div></div>
 <form class="filters card" method="get">
 <input name="q" value="<?= e($qs) ?>" placeholder="Пошук: ім'я, email, телефон, мітка, місто">
 <select name="f"><option value="">Усі</option><?php foreach (['accounts' => 'З акаунтом', 'noaccount' => 'Без акаунта', 'subscribed' => 'Підписані на розсилку', 'staff' => 'Команда'] as $k2 => $v): ?><option value="<?= $k2 ?>"<?= $f === $k2 ? ' selected' : '' ?>><?= $v ?></option><?php endforeach; ?></select>
@@ -60,6 +98,10 @@ admin_head('Контакти', 'contacts.php');
 <?php if (!$rows): ?><tr><td colspan="5" class="muted">Нічого не знайдено.</td></tr><?php endif; ?>
 </table></div>
 <?= pager($total, $per, $page, $keep) ?>
+<dialog id="imp" class="card"><form method="post" enctype="multipart/form-data" class="form"><?= csrf_field() ?><input type="hidden" name="act" value="import"><h2>Імпорт контактів з Wix</h2>
+<p class="muted">Wix → Contacts → Export → CSV. Нові email додаються з міткою «wix-контакт», наявні контакти не змінюються. Файл можна завантажувати повторно.</p>
+<label>CSV-файл<input type="file" name="csv" accept=".csv,text/csv" required></label>
+<div class="row"><button class="btn">Імпортувати</button><button class="btn o" type="button" onclick="this.closest('dialog').close()">Скасувати</button></div></form></dialog>
 <dialog id="add" class="card"><form method="post" class="form"><?= csrf_field() ?><input type="hidden" name="act" value="add"><h2>Новий контакт</h2>
 <?= field('name', "Ім'я") ?><?= field('email', 'Email', '', 'email', 'required') ?><?= field('phone', 'Телефон', '', 'tel') ?><?= field('tags', 'Мітки', '', 'text', 'placeholder="через кому: партнер, тренер"') ?>
 <div class="row"><button class="btn">Додати</button><button class="btn o" type="button" onclick="this.closest('dialog').close()">Скасувати</button></div></form></dialog>
