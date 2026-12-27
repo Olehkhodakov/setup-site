@@ -226,6 +226,8 @@ REDIRECTS = {
     '/for-donors-setup': '/projects/', '/trainingsforcompanies': '/business/', '/trainings': '/trainings/',
     '/events': '/events/', '/partners': '/partners/', '/about-us-setup': '/about/', '/blog': '/blog/',
     '/lesson1': '/courses/debate/', '/hr-lesson1': '/courses/human-rights/', '/human-rights-registration': '/courses/human-rights/',
+    # власні редиректи з Wix (SEO → URL Redirect Manager)
+    '/blank-10-1': '/courses/human-rights/', '/blank-2': '/volunteer', '/blank-8': '/events/', '/debateforcompanies': '/business/', '/lesson1-1': '/courses/human-rights/',
 }
 
 # Колаж у першому екрані головної (з макета Figma; поки фото зі старого сайту)

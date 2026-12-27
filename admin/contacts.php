@@ -52,9 +52,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['act'] ?? '') === 'import')
     };
     $cE = $col(['email'], ['status', 'subscri', 'bounce', 'label']); $cF = $col(['first name', "ім'я"]); $cL = $col(['last name', 'прізвище']);
     $cN = $col(['name'], ['first', 'last', 'company']); $cP = $col(['phone', 'телефон']); $cC = $col(['city', 'місто']);
-    $cS = $col(['subscriber status', 'email subscriber', 'subscription']); $cCr = $col(['created']); $cA = $col(['last activity', 'last seen']);
+    $cS = $col(['subscriber status', 'email subscriber', 'subscription']); $cCr = $col(['created']); $cA = $col(['last activity date', 'last seen']) ?? $col(['last activity']); $cT = $col(['labels', 'мітки']);
     if ($cE === null) { flash('У файлі не знайдено колонки з email.', 'err'); redirect('contacts.php'); }
-    $st = db()->prepare("INSERT OR IGNORE INTO users(name, email, phone, pass, source, subscribed, tags, city, created, last_seen) VALUES(?, ?, ?, '', 'wix', ?, 'wix-контакт', ?, ?, ?)");
+    $st = db()->prepare("INSERT OR IGNORE INTO users(name, email, phone, pass, source, subscribed, tags, city, created, last_seen) VALUES(?, ?, ?, '', 'wix', ?, ?, ?, ?, ?)");
     $g = fn($r, $c) => $c === null ? '' : trim((string)($r[$c] ?? ''));
     $dt = function (string $v, string $fmt) { $t = $v !== '' ? strtotime($v) : false; return $t ? date($fmt, $t) : null; };
     $added = 0; $seen = 0;
@@ -66,7 +66,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['act'] ?? '') === 'import')
         $name = trim($g($r, $cF) . ' ' . $g($r, $cL)) ?: ($g($r, $cN) ?: explode('@', $email)[0]);
         $sv = mb_strtolower($g($r, $cS));
         $sub = ($sv !== '' && str_contains($sv, 'subscribed') && !str_contains($sv, 'unsub') && !str_contains($sv, 'never')) ? 1 : 0;
-        $st->execute([mb_substr($name, 0, 120), $email, mb_substr($g($r, $cP), 0, 40), $sub, mb_substr($g($r, $cC), 0, 80), $dt($g($r, $cCr), 'Y-m-d') ?? date('Y-m-d'), $dt($g($r, $cA), 'Y-m-d H:i:s')]);
+        $phone = ltrim($g($r, $cP), "'"); $tags = implode(', ', array_filter(array_merge(['wix-контакт'], array_map('trim', explode(';', str_replace(',', ';', $g($r, $cT)))))));
+        $st->execute([mb_substr($name, 0, 120), $email, mb_substr($phone, 0, 40), $sub, mb_substr($tags, 0, 200), mb_substr($g($r, $cC), 0, 80), $dt($g($r, $cCr), 'Y-m-d') ?? date('Y-m-d'), $dt($g($r, $cA), 'Y-m-d H:i:s')]);
         $added += $st->rowCount();
     }
     db()->commit();
